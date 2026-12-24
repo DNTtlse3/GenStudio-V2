@@ -6,31 +6,38 @@ import {
   BsMagic
 } from "react-icons/bs";
 
+import Functionnalities from "@/app/components/functionnalities";
+import Link from 'next/link';
 
 export default function Home() {
   return (
-    <div className="p-5 flex flex-col gap-10">
-    <header>
+    <div className="p-5 flex flex-col gap-5">
 
-      <nav className="px-10 py-3 flex gap-96 items-center">
+    <header className="sticky top-0 z-50 bg-white">
+
+      <nav className="px-10 py-3 flex gap-85 items-center">
 
         <div className="flex flex-row gap-2 items-center">
           <BsFileEarmarkText className="text-purple-500" size={35}/>
           <p><strong>GenStudio</strong> Notion</p>
         </div>
 
-        <div className="flex flex-row gap-4">
-          <p>Fonctionnalités</p>
-          <p>Comment ça marche</p>
+        <div className="flex flex-row gap-3">
+          <Link href="/functionnalities" className="cursor-pointer border border-white rounded-xl hover:bg-gray-200">
+            Fonctionnalités
+          </Link>
+          <button className="cursor-pointer w-45 border border-white rounded-xl hover:bg-gray-200">
+            Comment ça marche
+          </button>
         </div>
 
         <div className="flex flex-row gap-5">
 
-          <button className="p-1 border border-gray-300 rounded-sm cursor-pointer">
+          <button className="p-1 flex-shrink h-9 w-32 border border-gray-300 rounded-xl cursor-pointer">
             Se connecter
           </button>
 
-          <button className="p-1 border rounded-sm bg-indigo-400 cursor-pointer text-white">
+          <button className="p-1 flex-shrink h-9 w-32 border rounded-xl bg-indigo-400 cursor-pointer text-white">
             Commencer
           </button>
 
