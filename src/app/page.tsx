@@ -1,3 +1,6 @@
+"use client";
+
+import { useState} from "react";
 import Image from "next/image";
 import {
   BsFileEarmarkText,
@@ -6,10 +9,15 @@ import {
   BsMagic
 } from "react-icons/bs";
 
-import Functionnalities from "@/app/components/functionnalities";
+
 import Link from 'next/link';
+import { useRouter } from "next/navigation";
+
 
 export default function Home() {
+
+  const router = useRouter();
+
   return (
     <div className="p-5 flex flex-col gap-5">
 
@@ -33,7 +41,10 @@ export default function Home() {
 
         <div className="flex flex-row gap-5">
 
-          <button className="p-1 flex-shrink h-9 w-32 border border-gray-300 rounded-xl cursor-pointer">
+          <button
+            className="p-1 flex-shrink h-9 w-32 border border-gray-300 rounded-xl cursor-pointer"
+            onClick={() => router.push("/users")}
+          >
             Se connecter
           </button>
 
